@@ -1,44 +1,230 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="theme-color" content="#080b14">
-    <title>LIMPEZA OPTIMIZER</title>
-    <link rel="stylesheet" href="style.css">
+
+    <title>Limpeza Optimizer</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon-512.png">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #080b14;
+            color: white;
+            min-height: 100vh;
+            padding: 30px;
+        }
+
+        header {
+            padding: 25px;
+            border-bottom: 1px solid #20283a;
+        }
+
+        header h1 {
+            color: #00e69a;
+            font-size: 28px;
+        }
+
+        header p {
+            color: #929bad;
+            margin-top: 8px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        .welcome {
+            margin-bottom: 30px;
+        }
+
+        .welcome h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .welcome p {
+            color: #929bad;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #111827;
+            border: 1px solid #263247;
+            border-radius: 18px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #00e69a;
+        }
+
+        .icon {
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #929bad;
+            line-height: 1.6;
+        }
+
+        button {
+            background: #00d991;
+            color: #06140f;
+            border: none;
+            padding: 14px 22px;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #00ffae;
+            transform: scale(1.04);
+        }
+
+        .status {
+            margin-top: 30px;
+            padding: 25px;
+            background: #111827;
+            border: 1px solid #263247;
+            border-radius: 18px;
+        }
+
+        .status p {
+            color: #929bad;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            color: #667085;
+            margin-top: 50px;
+            font-size: 13px;
+        }
+    </style>
 </head>
+
 <body>
 
 <header>
-    <h1>⚡ LIMPEZA OPTIMIZER</h1>
+    <h1>🧹 LIMPEZA OPTIMIZER</h1>
     <p>Seu dispositivo, mais organizado.</p>
 </header>
 
-<main>
-    <section class="card">
-        <h2>🚀 Otimização</h2>
-        <p>Faça uma análise do seu dispositivo.</p>
-        <button onclick="otimizar()">OTIMIZAR AGORA</button>
-        <p id="resultado">Aguardando análise...</p>
+<main class="container">
+
+    <div class="welcome">
+        <h2>Olá! Bem-vindo 👋</h2>
+        <p>Gerencie e acompanhe seu dispositivo.</p>
+    </div>
+
+    <div class="cards">
+
+        <section class="card">
+            <div class="icon">🚀</div>
+            <h3>Otimização</h3>
+            <p>Faça uma análise do seu dispositivo.</p>
+            <button onclick="otimizar()">
+                ANALISAR AGORA
+            </button>
+        </section>
+
+        <section class="card">
+            <div class="icon">💾</div>
+            <h3>Armazenamento</h3>
+            <p>Veja informações sobre o espaço disponível.</p>
+            <button onclick="armazenamento()">
+                VER ESPAÇO
+            </button>
+        </section>
+
+        <section class="card">
+            <div class="icon">⚡</div>
+            <h3>Desempenho</h3>
+            <p>Acompanhe informações do navegador.</p>
+            <button onclick="desempenho()">
+                VER DESEMPENHO
+            </button>
+        </section>
+
+        <section class="card">
+            <div class="icon">🛡️</div>
+            <h3>Segurança</h3>
+            <p>Confira dicas para manter seu computador seguro.</p>
+            <button onclick="seguranca()">
+                VER DICAS
+            </button>
+        </section>
+
+    </div>
+
+    <section class="status">
+        <h3>📊 Central de informações</h3>
+        <p id="resultado">Tudo pronto! Escolha uma opção acima.</p>
     </section>
 
-    <section class="card">
-        <h2>📱 Dispositivo</h2>
-        <p id="dispositivo">Detectando dispositivo...</p>
-    </section>
-
-    <section class="card">
-        <h2>🧹 Ferramentas</h2>
-        <button onclick="alert('Ferramenta de limpeza selecionada!')">Limpeza</button>
-        <button onclick="alert('Diagnóstico selecionado!')">Diagnóstico</button>
-        <button onclick="alert('Área gamer selecionada!')">Game Boost</button>
-    </section>
 </main>
 
 <footer>
     LIMPEZA OPTIMIZER © 2026
 </footer>
 
-<script src="script.js"></script>
+<script>
+
+function otimizar() {
+    document.getElementById("resultado").innerText =
+    "Análise visual concluída! A limpeza real do Windows ainda não está implementada.";
+}
+
+function armazenamento() {
+    document.getElementById("resultado").innerText =
+    "O navegador não permite visualizar todo o armazenamento do Windows.";
+}
+
+function desempenho() {
+    document.getElementById("resultado").innerText =
+    "Desempenho: " + navigator.hardwareConcurrency +
+    " núcleos lógicos detectados pelo navegador.";
+}
+
+function seguranca() {
+    document.getElementById("resultado").innerText =
+    "Dica: mantenha o Windows Defender e o Windows Update atualizados.";
+}
+
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./service-worker.js");
+}
+
+</script>
+
 </body>
 </html>
