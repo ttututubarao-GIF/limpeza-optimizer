@@ -1,0 +1,10 @@
+{
+  "name": "LIMPEZA OPTIMIZER",
+  "short_name": "LIMPEZA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080b14",
+  "theme_color": "#087cff",
+  "description": "Otimizador para celular e PC",
+  "icons": []
+}
