@@ -5,99 +5,72 @@
 }
 
 body {
-    background: #080b14;
+    background: #080b18;
     color: white;
     font-family: Arial, sans-serif;
-    min-height: 100vh;
+    text-align: center;
 }
 
 header {
-    text-align: center;
-    padding: 35px 15px;
-    background: linear-gradient(135deg, #101b35, #080b14);
-    border-bottom: 2px solid #087cff;
+    padding: 35px 10px;
+    background: #10172e;
+    border-bottom: 2px solid #286bff;
 }
 
 header h1 {
-    color: #168cff;
+    color: #3985ff;
     font-size: 27px;
-    text-shadow: 0 0 15px #087cff;
 }
 
 header p {
-    color: #aaa;
     margin-top: 10px;
+    color: #aaa;
 }
 
 main {
-    max-width: 750px;
-    margin: auto;
-    padding: 20px;
+    padding: 25px;
 }
 
 .card {
-    background: #111827;
-    border: 1px solid #193b65;
-    border-radius: 16px;
+    background: #111a30;
     padding: 25px;
-    margin-bottom: 20px;
-    box-shadow: 0 0 15px #071d38;
+    margin: 20px auto;
+    max-width: 450px;
+    border-radius: 15px;
+    border: 1px solid #263d68;
 }
 
 .card h2 {
-    color: #269aff;
+    color: #448cff;
     margin-bottom: 15px;
 }
 
 .card p {
     color: #bbb;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
 button {
-    background: linear-gradient(135deg, #087cff, #1746d1);
+    background: linear-gradient(90deg, #176bff, #792cff);
     color: white;
     border: none;
-    padding: 14px 22px;
+    padding: 15px 25px;
     border-radius: 10px;
-    font-size: 15px;
-    font-weight: bold;
     cursor: pointer;
-    margin: 5px;
-    transition: 0.3s;
+    font-weight: bold;
+    width: 100%;
 }
 
 button:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 20px #087cff;
+    transform: scale(1.03);
 }
 
-#resultado {
-    margin-top: 18px;
-    color: #25a5ff;
+h3 {
+    margin-top: 15px;
+    color: #38ff9c;
 }
 
 footer {
-    text-align: center;
     padding: 25px;
-    color: #666;
-}
-
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 21px;
-    }
-
-    main {
-        padding: 12px;
-    }
-
-    .card {
-        padding: 20px;
-    }
-
-    button {
-        width: 100%;
-        margin: 6px 0;
-    }
+    color: #777;
 }

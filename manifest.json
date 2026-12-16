@@ -1,2 +1,9 @@
-"start_url": "./",
-"scope": "./",
+{
+    "name": "Limpeza Optimizer",
+    "short_name": "Optimizer",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#080b18",
+    "theme_color": "#080b18",
+    "description": "Otimizador de PC"
+}

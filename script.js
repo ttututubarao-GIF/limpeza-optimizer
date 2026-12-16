@@ -1,25 +1,24 @@
 function otimizar() {
     const resultado = document.getElementById("resultado");
 
-    resultado.innerHTML = "🔍 Analisando seu dispositivo...";
+    resultado.innerText = "⚡ Analisando...";
 
     setTimeout(() => {
-        resultado.innerHTML = `
-        ✅ Análise concluída!<br>
-        ⚡ Dispositivo analisado.<br>
-        🧹 Pronto para verificar o armazenamento.<br>
-        🚀 LIMPEZA OPTIMIZER está funcionando!
-        `;
+        resultado.innerText = "✅ Análise concluída!";
     }, 2000);
 }
 
-// Detectar dispositivo
-const dispositivo = document.getElementById("dispositivo");
+function verificar() {
+    const ram = document.getElementById("ram");
 
-if (/Android/i.test(navigator.userAgent)) {
-    dispositivo.innerHTML = "📱 Android";
-} else if (/iPhone|iPad/i.test(navigator.userAgent)) {
-    dispositivo.innerHTML = "🍎 Apple";
-} else {
-    dispositivo.innerHTML = "💻 Computador";
+    if (navigator.deviceMemory) {
+        ram.innerText = "RAM aproximada: " + navigator.deviceMemory + " GB";
+    } else {
+        ram.innerText = "RAM não disponível no navegador.";
+    }
+}
+
+function gameBoost() {
+    document.getElementById("game").innerText =
+        "🎮 Game Boost visual ativado!";
 }
