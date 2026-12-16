@@ -5,72 +5,116 @@
 }
 
 body {
+    font-family: Arial, sans-serif;
     background: #080b18;
     color: white;
-    font-family: Arial, sans-serif;
-    text-align: center;
+    min-height: 100vh;
 }
 
 header {
-    padding: 35px 10px;
-    background: #10172e;
-    border-bottom: 2px solid #286bff;
+    text-align: center;
+    padding: 45px 20px;
+    background: linear-gradient(135deg, #101c3d, #073b75);
+    border-bottom: 2px solid #168cff;
 }
 
 header h1 {
-    color: #3985ff;
-    font-size: 27px;
+    font-size: clamp(25px, 5vw, 40px);
+    color: #36a5ff;
+    margin-bottom: 12px;
 }
 
 header p {
-    margin-top: 10px;
-    color: #aaa;
+    color: #c5d9f5;
+    font-size: 16px;
 }
 
 main {
-    padding: 25px;
+    width: min(1100px, 92%);
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
 }
 
 .card {
     background: #111a30;
-    padding: 25px;
-    margin: 20px auto;
-    max-width: 450px;
-    border-radius: 15px;
-    border: 1px solid #263d68;
+    border: 1px solid #253c61;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 8px 25px #0005;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #168cff;
 }
 
 .card h2 {
-    color: #448cff;
+    color: #36a5ff;
     margin-bottom: 15px;
+    font-size: 21px;
 }
 
 .card p {
-    color: #bbb;
-    margin-bottom: 20px;
+    color: #c0cce0;
+    margin-bottom: 18px;
+    line-height: 1.5;
 }
 
 button {
-    background: linear-gradient(90deg, #176bff, #792cff);
-    color: white;
-    border: none;
-    padding: 15px 25px;
-    border-radius: 10px;
-    cursor: pointer;
-    font-weight: bold;
     width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #087cff, #00b7ff);
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
 }
 
 button:hover {
-    transform: scale(1.03);
+    filter: brightness(1.2);
+    transform: scale(1.02);
 }
 
-h3 {
-    margin-top: 15px;
-    color: #38ff9c;
+button:active {
+    transform: scale(0.97);
+}
+
+.card h3 {
+    margin-top: 18px;
+    color: #42d99b;
 }
 
 footer {
+    text-align: center;
     padding: 25px;
-    color: #777;
+    color: #8495b3;
+    border-top: 1px solid #253c61;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 7px;
+}
+
+@media (max-width: 650px) {
+    header {
+        padding: 30px 15px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        width: 90%;
+        margin: 22px auto;
+        gap: 16px;
+    }
+
+    .card {
+        padding: 22px;
+    }
 }
